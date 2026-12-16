@@ -473,6 +473,7 @@ body{background:#F5F2EC}
 .map-info-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .map-info-tag{border-radius:999px;background:#F0EFED;padding:7px 11px;font-size:11px;color:#3D3935}
 .map-info-directions{display:inline-block;margin-top:13px;border-radius:999px;background:#262320;color:#fff!important;padding:9px 13px;text-decoration:none;font-size:12px;font-weight:700}
+.map-search-pin{display:flex;align-items:center;gap:6px;transform:translateY(-2px);filter:drop-shadow(0 3px 4px #0003);white-space:nowrap}.map-search-pin span{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;background:#ab5844;color:#fff;font-size:18px;border:2px solid #fff}.map-search-pin span::first-letter{transform:rotate(45deg)}.map-search-pin b{padding:6px 9px;border-radius:8px;background:#fff;color:#294237;font-size:11px;font-weight:700;box-shadow:0 2px 8px #0002}
 .gm-style .gm-style-iw-c{border-radius:18px!important;padding:17px!important;box-shadow:0 10px 32px rgba(38,34,30,.2)!important}
 .gm-style .gm-style-iw-d{overflow:auto!important;max-height:280px!important}
 .gm-style .gm-ui-hover-effect{top:4px!important;right:4px!important}
@@ -518,8 +519,9 @@ body{background:#fff!important;color:#252a26}
 .stamp-logo::before{content:'';position:absolute;inset:5px;border:1.5px dashed #788b71;border-radius:10px}
 .stamp-logo span{font-size:20px;z-index:1}
 .header-actions{display:flex;align-items:center;gap:12px}
-.top-search{width:min(300px,30vw);height:42px;border-radius:999px;background:#f4f4f1;display:flex;align-items:center;padding:0 14px;gap:9px;color:#717770}
-.top-search>span{font-size:25px;line-height:1}.top-search input{width:100%;border:0;outline:0;background:transparent;font:400 12px var(--sans);color:#2a302c}.top-search input::placeholder{color:#888b83}
+.top-search{width:min(340px,32vw);height:42px;border-radius:999px;background:#f4f4f1;display:flex;align-items:center;padding:0 6px 0 14px;gap:9px;color:#717770}
+.top-search>span{font-size:25px;line-height:1}.top-search input{width:100%;border:0;outline:0;background:transparent;font:400 12px var(--sans);color:#2a302c;min-width:0}.top-search input::placeholder{color:#888b83}
+.top-search button{width:32px;height:32px;border:0;border-radius:50%;background:#294237;color:#fff;display:grid;place-items:center;font:700 16px/1 var(--sans);cursor:pointer;flex:none}.top-search button:hover{background:#1f342b}.top-search button:focus-visible{outline:2px solid #294237;outline-offset:2px}
 .header-icon-btn,.my-map-btn{height:42px;border:0;cursor:pointer;font:600 12px var(--sans)}
 .header-icon-btn{width:42px;border-radius:50%;background:#eef2ec;color:#2c4638;font-size:20px}.header-icon-btn.active{background:#e7eee5;color:#ab5844}
 .my-map-btn{border-radius:999px;padding:0 24px;background:#294237;color:white}
@@ -939,159 +941,6 @@ button,input,textarea,select{font-family:var(--sans)!important;font-weight:400!i
 .card-stamp.is-want,.wordmark-period{color:var(--muted-burgundy)!important}
 .card-stamp.is-want{border-color:var(--muted-burgundy)}
 .index-card-footer{color:var(--muted-burgundy)!important}
-
-/* Notion-inspired Index. Map styles continue to use the shared rules above. */
-body.index-view-active{background:var(--almond-cream)!important}
-.index-view-active .hero.stamped-topbar{min-height:72px!important;height:auto!important;padding:14px max(24px,4vw)!important;align-items:center!important;gap:20px!important;background:var(--almond-cream)!important;border-bottom:1px solid var(--muted-sage)!important}
-.index-view-active .brand-lockup strong{font:700 32px/1 var(--sans)!important;letter-spacing:-.065em!important;color:var(--dark-espresso)!important}
-.index-view-active .wordmark-period{color:var(--muted-burgundy)!important}
-.index-view-active .header-actions{padding:0!important;gap:10px!important}
-.index-view-active .top-search{height:40px!important;width:min(300px,27vw)!important;border:1px solid var(--muted-sage)!important;background:var(--almond-cream)!important;border-radius:10px!important}
-.index-view-active .view-toggle{height:40px!important;width:132px!important;border:1px solid var(--muted-sage)!important;border-radius:10px!important}
-.index-view-active .view-toggle button{border-radius:7px!important;font:600 11px/1 var(--sans)!important;letter-spacing:.04em!important}
-.index-view-active .view-toggle button[aria-pressed="true"],.index-view-active .my-map-btn{background:var(--muted-burgundy)!important;color:var(--cream)!important}
-.index-view-active .my-map-btn{height:40px!important;border-radius:10px!important;border:1px solid var(--muted-burgundy)!important}
-.index-view-active .folder{max-width:1600px!important;margin:0 auto!important;padding:32px max(24px,4vw) 48px!important}
-.index-view-active .status-folder.tabs{background:transparent!important;gap:6px!important;margin:0 0 18px!important;align-items:center!important;flex-wrap:wrap!important}
-.index-view-active .status-folder .status-tab{min-height:34px!important;padding:7px 12px!important;margin:0!important;border:1px solid transparent!important;border-radius:8px!important;background:transparent!important;color:var(--ink)!important;font:500 13px/1.2 var(--sans)!important;gap:8px!important;box-shadow:none!important}
-.index-view-active .status-folder .status-tab.active{background:var(--muted-burgundy)!important;color:var(--cream)!important;padding:7px 12px!important}
-.index-view-active .status-folder .status-tab.active::after{display:none!important}
-.index-view-active .status-tab-count{font:400 11px/1 var(--sans)!important;letter-spacing:0!important;opacity:.8}
-.index-view-active .folder-body{padding:0!important;border:0!important;border-radius:0!important;background:transparent!important}
-.index-view-active .folder-body>.filter-bar{background:var(--mist-grey)!important;border:1px solid var(--muted-sage)!important;border-radius:12px!important;padding:16px 18px!important;margin:0 0 30px!important;gap:10px!important}
-.index-view-active .folder-body>.filter-bar .filter-group{grid-template-columns:72px minmax(0,1fr)!important;gap:10px!important}
-.index-view-active .folder-body>.filter-bar .toolbar-label{font:600 12px/1.2 var(--sans)!important;letter-spacing:0!important;text-transform:capitalize;color:var(--ink)!important}
-.index-view-active .folder-body>.filter-bar .filter-divider{margin:2px 0!important;border-top:1px solid var(--muted-sage)!important}
-.index-view-active .folder-body>.filter-bar .region-btn,.index-view-active .folder-body>.filter-bar #catFilters .filter-btn{border:1px solid var(--muted-sage)!important;background:var(--cream)!important;border-radius:7px!important;min-height:30px!important;padding:6px 10px!important;font:500 12px/1.2 var(--sans)!important}
-.index-view-active .folder-body>.filter-bar .region-btn.active,.index-view-active .folder-body>.filter-bar #catFilters .filter-btn.active{background:var(--harvest-olive)!important;border-color:var(--harvest-olive)!important;color:var(--cream)!important}
-.index-view-active .folder-body>.index-view .index-heading{border:0!important;margin:0 0 18px!important;padding:0!important;align-items:end!important}
-.index-view-active .index-heading .eyebrow{font:500 12px/1.4 var(--sans)!important;letter-spacing:0!important;color:var(--harvest-olive)!important}
-.index-view-active .index-heading h2{font:600 clamp(30px,4vw,48px)/1.12 var(--sans)!important;letter-spacing:-.045em!important;color:var(--dark-espresso)!important;margin:4px 0 0!important}
-.index-view-active .index-count{font:500 13px/1.3 var(--sans)!important;letter-spacing:0!important;text-transform:none!important;color:var(--harvest-olive)!important}
-.index-view-active .index-grid{gap:16px!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
-.index-view-active .index-card{border:1px solid var(--muted-sage)!important;border-radius:12px!important;background:var(--almond-cream)!important;box-shadow:none!important;transition:border-color .15s ease!important}
-.index-view-active .index-card:hover,.index-view-active .index-card:focus-visible{transform:none!important;border-color:var(--muted-burgundy)!important;box-shadow:none!important}
-.index-view-active .index-card-art{height:clamp(150px,16vw,230px)!important;min-height:0!important;background:var(--card-bg)!important}
-.index-view-active .index-card-art:before{display:none!important}
-.index-view-active .index-card-art svg{width:54%!important;height:74%!important;filter:none!important}
-.index-view-active .index-card-art img{width:100%!important;height:100%!important;filter:none!important}
-.index-view-active .index-card-body{padding:16px 18px 14px!important}
-.index-view-active .index-card-title{font:600 21px/1.22 var(--sans)!important;letter-spacing:-.025em!important;color:var(--ink)!important}
-.index-view-active .index-card-title .en{font:400 14px/1.35 var(--sans)!important;color:var(--harvest-olive)!important}
-.index-view-active .index-card-note{font:400 14px/1.5 var(--sans)!important;color:var(--ink)!important;margin:9px 0 12px!important;white-space:normal!important}
-.index-view-active .category-pill,.index-view-active .index-vibe{border-radius:5px!important;font:500 11px/1.25 var(--sans)!important}
-.index-view-active .category-pill{border:0!important;margin-bottom:9px!important}
-.index-view-active .index-card-footer{border-top:1px solid var(--muted-sage)!important;margin-top:12px!important;padding-top:9px!important;font:500 12px/1.3 var(--sans)!important;letter-spacing:0!important;text-transform:none!important}
-.index-view-active .index-number,.index-view-active .country-flag{border:1px solid var(--muted-sage)!important;background:var(--cream)!important;color:var(--ink)!important;border-radius:6px!important}
-.index-view-active .card-stamp{width:64px!important;height:64px!important;font-size:7px!important;transform:none!important}
-.index-view-active .folder-body>.progress-strip{border:1px solid var(--muted-sage)!important;border-radius:10px!important;box-shadow:none!important;background:var(--mist-grey)!important}
-.index-view-active .index-card:focus-visible,.index-view-active button:focus-visible,.index-view-active input:focus-visible{outline:2px solid var(--muted-burgundy)!important;outline-offset:2px!important}
-@media(max-width:980px){.index-view-active .index-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media(max-width:720px){
- .index-view-active .hero.stamped-topbar{padding:12px 16px!important;flex-wrap:wrap!important;gap:12px!important}
- .index-view-active .header-actions{width:100%!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto!important}
- .index-view-active .top-search{grid-column:1/-1!important;width:100%!important}
- .index-view-active .folder{padding:20px 16px 32px!important;margin:0!important}
- .index-view-active .folder-body>.filter-bar .filter-group{grid-template-columns:1fr!important;gap:6px!important}
- .index-view-active .index-card-art{height:190px!important}
-}
-@media(max-width:560px){.index-view-active .index-grid{grid-template-columns:minmax(0,1fr)!important}.index-view-active .header-actions .view-toggle{width:132px!important}.index-view-active .index-heading{gap:8px!important}}
-@media(prefers-reduced-motion:reduce){.index-view-active .index-card{transition:none!important}}
-
-/* Connected folder tabs around the Notion-inspired Index. */
-.index-view-active .status-folder.tabs{position:relative!important;z-index:2!important;display:flex!important;align-items:flex-end!important;gap:0!important;flex-wrap:nowrap!important;margin:0 0 -2px!important;padding:0!important;overflow:visible!important;background:transparent!important}
-.index-view-active .status-folder .status-tab{position:relative!important;flex:none!important;margin:0!important;min-height:42px!important;padding:9px 18px!important;border:2px solid var(--dark-espresso)!important;border-bottom:0!important;border-radius:14px 14px 0 0!important;color:var(--dark-espresso)!important;font:600 13px/1.2 var(--sans)!important}
-.index-view-active .status-folder .status-all:not(.active){background:var(--cloud-blue)!important}
-.index-view-active .status-folder .status-want:not(.active){background:var(--muted-burgundy)!important;color:var(--almond-cream)!important}
-.index-view-active .status-folder .status-visited:not(.active){background:var(--muted-sage)!important;color:var(--dark-espresso)!important}
-.index-view-active .status-folder .status-tab.active{z-index:5!important;background:var(--almond-cream)!important;color:var(--dark-espresso)!important;padding-bottom:13px!important}
-.index-view-active .status-folder .status-tab.active::after{display:block!important;content:"";position:absolute;left:0;right:0;bottom:-4px;height:8px;background:var(--almond-cream);pointer-events:none}
-.index-view-active .folder-body{position:relative!important;z-index:1!important;padding:24px!important;border:2px solid var(--dark-espresso)!important;border-radius:0 18px 18px 18px!important;background:var(--almond-cream)!important}
-.index-view-active .folder-body>.filter-bar{width:100%!important}
-@media(max-width:560px){
- .index-view-active .status-folder.tabs{overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important}
- .index-view-active .status-folder .status-tab{padding:8px 12px!important;min-height:38px!important;font-size:12px!important}
- .index-view-active .status-folder .status-tab.active{padding-bottom:12px!important}
- .index-view-active .folder-body{padding:16px 12px!important}
-}
-/* Fixed overlapping tabs: hover lifts; clicking selects the folder. */
-.index-view-active .status-folder.tabs{
-  position:relative!important;z-index:2!important;display:flex!important;align-items:flex-end!important;
-  justify-content:flex-start!important;gap:0!important;flex-wrap:nowrap!important;
-  height:46px!important;margin:0 0 -2px!important;padding:0!important;overflow:visible!important;
-  background:transparent!important;isolation:isolate;
-}
-.index-view-active .status-folder .archive-layer{
-  position:relative!important;inset:auto!important;flex:0 1 auto!important;min-width:0!important;height:auto!important;
-  bottom:auto!important;left:auto!important;right:auto!important;transform:none!important;pointer-events:auto!important;
-  z-index:3;--tab-paper:var(--cloud-blue);--tab-ink:var(--dark-espresso);
-}
-.index-view-active .status-folder .archive-layer + .archive-layer{margin-left:-12px!important}
-.index-view-active .status-folder .archive-layer + .archive-layer .status-tab{padding-left:30px!important}
-.index-view-active .status-folder .archive-layer[data-status="unvisited"]{z-index:2;--tab-paper:var(--muted-burgundy);--tab-ink:var(--almond-cream)}
-.index-view-active .status-folder .archive-layer[data-status="visited"]{z-index:1;--tab-paper:var(--muted-sage);--tab-ink:var(--dark-espresso)}
-.index-view-active .status-folder .archive-layer::before{content:none!important;display:none!important}
-.index-view-active .status-folder .archive-layer .status-tab{
-  position:relative!important;top:0!important;left:auto!important;pointer-events:auto!important;
-  height:38px!important;min-height:38px!important;padding:0 18px!important;margin:0!important;
-  border:1px solid color-mix(in srgb,var(--dark-espresso) 55%,transparent)!important;
-  border-bottom:0!important;border-radius:13px 13px 0 0!important;background:var(--tab-paper)!important;
-  color:var(--tab-ink)!important;font:600 13px/1 var(--sans)!important;gap:9px!important;
-  box-shadow:0 -2px 5px rgba(58,52,47,.08)!important;
-  transform:translateY(0)!important;transition:transform 260ms cubic-bezier(.22,.75,.22,1),box-shadow 260ms ease;
-  will-change:transform;
-}
-.index-view-active .status-folder .archive-layer .status-tab.active{
-  z-index:4!important;background:var(--tab-paper)!important;color:var(--tab-ink)!important;
-  border-top:1px solid color-mix(in srgb,var(--dark-espresso) 55%,transparent)!important;
-  box-shadow:0 -3px 7px rgba(58,52,47,.12)!important;
-}
-@media(hover:hover) and (pointer:fine){
- .index-view-active .status-folder .archive-layer:hover .status-tab{transform:translateY(-6px)!important;box-shadow:0 -4px 8px rgba(58,52,47,.12)!important}
-}
-.index-view-active .status-folder .archive-layer .status-tab::after{display:block!important;content:"";position:absolute;left:0;right:0;bottom:-7px;height:8px;background:var(--tab-paper);pointer-events:none}
-.index-view-active .status-folder .archive-layer .status-tab.active::after{background:var(--tab-paper)!important}
-.index-view-active .status-folder .archive-layer .status-tab:focus-visible{outline:2px solid var(--dark-espresso)!important;outline-offset:2px!important}
-.index-view-active .status-folder .status-tab-count{font:400 11px/1 var(--sans)!important;letter-spacing:0!important;opacity:.8!important}
-.index-view-active .folder-body{
-  position:relative!important;z-index:1!important;padding:24px!important;
-  border:2px solid var(--dark-espresso)!important;border-radius:0 16px 16px 16px!important;
-  background-color:var(--almond-cream)!important;
-  background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(58,52,47,.018) 3px 4px)!important;
-  box-shadow:0 5px 14px rgba(58,52,47,.10)!important;
-}
-.index-view-active .folder-body>.filter-bar{width:100%!important}
-@media(max-width:560px){
- .index-view-active .status-folder.tabs{height:43px!important;gap:0!important;overflow:visible!important}
- .index-view-active .status-folder .archive-layer .status-tab{height:35px!important;min-height:35px!important;padding:0 10px!important;font-size:12px!important;gap:6px!important}
- .index-view-active .status-folder .archive-layer + .archive-layer{margin-left:-8px!important}
- .index-view-active .status-folder .archive-layer + .archive-layer .status-tab{padding-left:18px!important}
- .index-view-active .folder-body{padding:16px 12px!important}
-}
-@media(prefers-reduced-motion:reduce){.index-view-active .status-folder .archive-layer .status-tab{transition:none!important;will-change:auto}}
-
-/* The selected tab and its folder share one paper color. */
-.index-view-active .folder{--folder-paper:var(--cloud-blue);--folder-ink:var(--dark-espresso)}
-.index-view-active .folder:has(.status-want.active){--folder-paper:var(--muted-burgundy);--folder-ink:var(--almond-cream)}
-.index-view-active .folder:has(.status-visited.active){--folder-paper:var(--muted-sage);--folder-ink:var(--dark-espresso)}
-.index-view-active .folder .folder-body{background-color:var(--folder-paper)!important;color:var(--folder-ink)!important}
-.index-view-active .folder-body>.filter-bar,
-.index-view-active .folder-body>.progress-strip{background:transparent!important;border-color:color-mix(in srgb,var(--folder-ink) 35%,transparent)!important}
-.index-view-active .folder-body>.filter-bar .toolbar-label,
-.index-view-active .folder-body .filter-context,
-.index-view-active .folder-body .index-heading h2,
-.index-view-active .folder-body .index-heading .eyebrow,
-.index-view-active .folder-body .index-count,
-.index-view-active .folder-body .progress-label,
-.index-view-active .folder-body .progress-count{color:var(--folder-ink)!important}
-.index-view-active .folder-body>.filter-bar .filter-divider{border-color:color-mix(in srgb,var(--folder-ink) 35%,transparent)!important}
-.index-view-active .folder-body>.filter-bar .region-btn,
-.index-view-active .folder-body>.filter-bar #catFilters .filter-btn{color:var(--dark-espresso)!important}
-.index-view-active .folder-body>.filter-bar .region-btn.active,
-.index-view-active .folder-body>.filter-bar #catFilters .filter-btn.active{background:var(--dark-espresso)!important;color:var(--almond-cream)!important;border-color:var(--dark-espresso)!important}
-.index-view-active .folder-body .progress-track{background:color-mix(in srgb,var(--folder-ink) 15%,transparent)!important;border-color:var(--folder-ink)!important}
-.index-view-active .folder-body .progress-track span{background:var(--folder-ink)!important}
-.index-view-active .folder-body button:focus-visible{outline-color:var(--folder-ink)!important}
 </style>
 </head>
 <body>
@@ -1101,7 +950,7 @@ body.index-view-active{background:var(--almond-cream)!important}
     <strong>stamped<span class="wordmark-period">.</span></strong>
   </a>
   <div class="header-actions">
-    <label class="top-search"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Search places or neighbourhoods…" aria-label="Search places or neighbourhoods"></label>
+    <label class="top-search"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Search places or addresses…" aria-label="Search places or addresses"><button type="button" id="placeSearchBtn" aria-label="Search map">↗</button></label>
     <div class="view-toggle" role="group" aria-label="View mode">
       <button type="button" data-view="index" aria-pressed="true" onclick="setViewMode('index')">INDEX</button>
       <button type="button" data-view="map" aria-pressed="false" onclick="setViewMode('map')">MAP</button>
@@ -1111,9 +960,9 @@ body.index-view-active{background:var(--almond-cream)!important}
 </header>
 <div class="folder">
   <nav class="status-folder tabs" aria-label="Filter by visit status">
-    <div class="archive-layer" data-status="all" data-depth="0" style="--depth:0"><button type="button" class="status-tab tab status-all active" data-status="all" aria-pressed="true" onclick="setStatusFilter('all')"><span>All places</span><span class="status-tab-count" id="statusCountAll">0</span></button></div>
-    <div class="archive-layer" data-status="unvisited" data-depth="1" style="--depth:1"><button type="button" class="status-tab tab status-want" data-status="unvisited" aria-pressed="false" onclick="setStatusFilter('unvisited')"><span>Want to go</span><span class="status-tab-count" id="statusCountWant">0</span></button></div>
-    <div class="archive-layer" data-status="visited" data-depth="2" style="--depth:2"><button type="button" class="status-tab tab status-visited" data-status="visited" aria-pressed="false" onclick="setStatusFilter('visited')"><span>Visited</span><span class="status-tab-count" id="statusCountVisited">0</span></button></div>
+    <button type="button" class="status-tab tab status-all active" data-status="all" aria-pressed="true" onclick="setStatusFilter('all')"><span>All places</span><span class="status-tab-count" id="statusCountAll">0</span></button>
+    <button type="button" class="status-tab tab status-want" data-status="unvisited" aria-pressed="false" onclick="setStatusFilter('unvisited')"><span>Want to go</span><span class="status-tab-count" id="statusCountWant">0</span></button>
+    <button type="button" class="status-tab tab status-visited" data-status="visited" aria-pressed="false" onclick="setStatusFilter('visited')"><span>Visited</span><span class="status-tab-count" id="statusCountVisited">0</span></button>
   </nav>
   <div class="folder-body">
     <nav class="filter-bar panel" id="stickyBar" aria-label="Filter saved places">
@@ -1300,7 +1149,7 @@ Object.entries(DISTRICT_MAP).forEach(([dist,subs])=>subs.forEach(s=>AREA_TO_DIST
 
 // ── Filter state ──
 let activeRegion=PRIMARY_REGION, activeCats=new Set(["all"]), activeDistrict=ALL_LABEL, activeArea=ALL_LABEL, activeStatus="all", searchQuery="", activeFavorites=false, selectedPlaceKey=null;
-let viewMode='index';
+let viewMode=window.innerWidth<=720?'index':'map';
 let mapAreaBounds=null, activeCuisine=ALL_LABEL;
 
 const INDEX_PALETTE=['#C2D6EF','#AFB4AC','#D9DFDF','#F4F3E1'];
@@ -1409,6 +1258,8 @@ function init(){
   document.querySelectorAll('.status-btn').forEach(b=>{ b.classList.toggle('active',b.dataset.status==='all'); });
   // Search
   document.getElementById('searchInput').addEventListener('input',e=>{ searchQuery=e.target.value.trim().toLowerCase(); render(); });
+  document.getElementById('placeSearchBtn')?.addEventListener('click',geocodeMapSearch);
+  document.getElementById('searchInput')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();geocodeMapSearch();}});
   // Scroll to top
   window.addEventListener('scroll',()=>{
     document.getElementById('scrollTop').classList.toggle('show',window.scrollY>400);
@@ -1460,7 +1311,9 @@ window.setStatusFilter=function(s){
   activeStatus=s;
   document.querySelectorAll('.status-btn').forEach(b=>{
     b.classList.remove('active','active-visited','active-unvisited');
-    if(b.dataset.status===s)b.classList.add(s==='visited'?'active-visited':s==='unvisited'?'active-unvisited':'active');
+    if(b.dataset.status===s){
+      b.classList.add(s==='visited'?'active-visited':s==='unvisited'?'active-unvisited':'active');
+    }
   });
   render();
 };
@@ -1842,12 +1695,48 @@ function getFilteredItems(){
 }
 
 
-let mapInstance=null,mapMarkers=new Map(),clustererInstance=null,AdvancedMarkerCtor=null;
+let mapInstance=null,mapMarkers=new Map(),clustererInstance=null,AdvancedMarkerCtor=null,searchMarker=null,searchInfoWindow=null,placesAutocomplete=null,addressAutocomplete=null;
+function escapeHtml(value){return esc(String(value||''));}
+function showMapSearchResult(place){
+  if(!place?.geometry?.location||!mapInstance||!AdvancedMarkerCtor)return;
+  const location=place.geometry.location,lat=typeof location.lat==='function'?location.lat():location.lat,lng=typeof location.lng==='function'?location.lng():location.lng;
+  const address=place.formatted_address||place.name||document.getElementById('searchInput')?.value||'Selected address';
+  if(searchMarker) searchMarker.map=null;
+  const pin=document.createElement('div');pin.className='map-search-pin';pin.innerHTML='<span>⌖</span><b>'+escapeHtml(place.name||'Selected address')+'</b>';
+  searchMarker=new AdvancedMarkerCtor({map:mapInstance,position:{lat,lng},content:pin,title:address,gmpClickable:true,anchorLeft:'-50%',anchorTop:'-100%'});
+  if(!searchInfoWindow) searchInfoWindow=new google.maps.InfoWindow();
+  searchInfoWindow.setContent('<div class="map-info-card"><div class="map-info-name">'+escapeHtml(place.name||'Selected address')+'</div><div class="map-info-address">'+escapeHtml(address)+'</div><div class="map-info-directions" style="display:inline-block;margin-top:13px">Map search result</div></div>');
+  searchInfoWindow.open({map:mapInstance,anchor:searchMarker});
+  mapInstance.panTo({lat,lng});mapInstance.setZoom(Math.max(mapInstance.getZoom()||0,16));
+}
+function geocodeMapSearch(){
+  const query=document.getElementById('searchInput')?.value.trim();if(!query||!window.google?.maps||!mapInstance)return;
+  const selected=placesAutocomplete?.getPlace();
+  if(selected?.geometry){showMapSearchResult(selected);return;}
+  new google.maps.Geocoder().geocode({address:query},(results,status)=>{
+    if(status==='OK'&&results[0]) showMapSearchResult({name:query,formatted_address:results[0].formatted_address,geometry:results[0].geometry});
+    else alert('No map address found. Choose an autocomplete suggestion or try a more complete address.');
+  });
+}
+function setupPlacesSearch(){
+  if(!window.google?.maps?.places)return;
+  const search=document.getElementById('searchInput');
+  if(search&&!placesAutocomplete){
+    placesAutocomplete=new google.maps.places.Autocomplete(search,{fields:['geometry','formatted_address','name','place_id'],types:['geocode']});
+    placesAutocomplete.addListener('place_changed',()=>{const place=placesAutocomplete.getPlace();if(place?.geometry){search.value=place.formatted_address||place.name||search.value;searchQuery='';render();showMapSearchResult(place);}});
+  }
+  const address=document.getElementById('fAddress');
+  if(address&&!addressAutocomplete){
+    addressAutocomplete=new google.maps.places.Autocomplete(address,{fields:['geometry','formatted_address','name'],types:['geocode']});
+    addressAutocomplete.addListener('place_changed',()=>{const place=addressAutocomplete.getPlace();if(!place?.geometry)return;const loc=place.geometry.location;address.value=place.formatted_address||place.name||address.value;document.getElementById('fLat').value=(typeof loc.lat==='function'?loc.lat():loc.lat).toFixed(7);document.getElementById('fLng').value=(typeof loc.lng==='function'?loc.lng():loc.lng).toFixed(7);updateMapsLookup();});
+  }
+}
 window.initKLEatsMap=async function(){
   const markerLibrary=await google.maps.importLibrary('marker');AdvancedMarkerCtor=markerLibrary.AdvancedMarkerElement;
   const center=MAP_DEFAULT.center||[49.25,-123.12];
   mapInstance=new google.maps.Map(document.getElementById('map'),{center:{lat:center[0],lng:center[1]},zoom:MAP_DEFAULT.zoom||10,mapId:'816403335dda25e4f6287de2',mapTypeId:'roadmap',mapTypeControl:false,streetViewControl:false,fullscreenControl:true,clickableIcons:false,gestureHandling:'greedy'});
   const status=document.getElementById('mapStatus');if(status)status.textContent='Places you saved · mark visits and add photos to make this map yours.';
+  setupPlacesSearch();
   renderMap();
 };
 function markerIcon(d){return ({coffee:'☕',tea:'🍵',bakery:'🍰',restaurant:'🍴',drinks:'🥤'})[d.cat]||'📍';}
@@ -1866,7 +1755,8 @@ function renderMap(){
   const items=getFilteredItems(),markers=[],bounds=new google.maps.LatLngBounds();
   items.forEach(d=>{
     const coords=placeCoords(d),position={lat:coords[0],lng:coords[1]},key=itemKey(d);
-    const marker=new AdvancedMarkerCtor({position,content:makeMapPin(d),title:d.name,gmpClickable:true,anchorLeft:'-50%',anchorTop:'-100%'});
+    const address=d.address||[d.area,d.region].filter(Boolean).join(', ');
+    const marker=new AdvancedMarkerCtor({position,content:makeMapPin(d),title:[d.name,address].filter(Boolean).join(' · '),gmpClickable:true,anchorLeft:'-50%',anchorTop:'-100%'});
     marker.addEventListener('gmp-click',()=>window.selectPlaceByKey(key,false));
     markers.push(marker);mapMarkers.set(key,marker);bounds.extend(position);
   });
@@ -1877,7 +1767,10 @@ function renderMap(){
 }
 
 const googleMapScript=document.createElement('script');
+// Places is required for address autocomplete and map search.
+const googlePlacesLibraries='marker,places';
 googleMapScript.src='https://maps.googleapis.com/maps/api/js?key=AIzaSyCKocOWTG7IVfD4TSmioyUZOvrhrOCXgAw&callback=initKLEatsMap&loading=async&v=weekly&libraries=marker';
+googleMapScript.src=googleMapScript.src.replace('libraries=marker','libraries='+googlePlacesLibraries);
 googleMapScript.async=true;googleMapScript.onerror=()=>{const s=document.getElementById('mapStatus');if(s)s.textContent='Google Maps did not load. Check that the supplied key has Maps JavaScript API enabled and billing configured.';};
 window.gm_authFailure=function(){const s=document.getElementById('mapStatus');if(s)s.textContent='Google rejected this key for the Maps JavaScript API. Enable that API for the key and allow this website’s referrer.';};
 document.head.appendChild(googleMapScript);
